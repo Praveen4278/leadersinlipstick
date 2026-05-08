@@ -56,8 +56,16 @@
   --color-sidebar-accent-border: var(--sidebar-accent-border);
   --color-sidebar-ring: hsl(var(--sidebar-ring));
 
-  --font-sans: var(--app-font-sans);
-  --font-serif: var(--app-font-serif);
+  /* Luxury Font Pairings */
+  --font-playfair: 'Playfair Display', serif;
+  --font-cormorant: 'Cormorant Garamond', serif;
+  --font-bodoni: 'Bodoni Moda', serif;
+  --font-manrope: 'Manrope', sans-serif;
+  --font-dmsans: 'DM Sans', sans-serif;
+  --font-inter: 'Inter', sans-serif;
+
+  --font-sans: var(--font-inter);
+  --font-serif: var(--font-playfair);
   --font-mono: var(--app-font-mono);
 
   --radius-sm: calc(var(--radius) - 4px);
@@ -79,92 +87,98 @@
   --elevate-1: rgba(0, 0, 0, .03);
   --elevate-2: rgba(0, 0, 0, .08);
 
-  --background: 0 0% 100%;
-  /* White */
-  --foreground: 0 100% 15%;
-  /* Deep dark red for high contrast typography */
+  --background: 22 42% 92%; /* Ivory / Text Cream */
+  --foreground: 346 100% 10%; /* Oxblood / Dark Accent */
 
-  --border: 46 65% 52%;
-  /* Gold accent borders */
-  --input: 46 65% 52%;
-  --ring: 46 65% 52%;
+  --border: 38 46% 60%; /* Luxury Gold */
+  --input: 38 46% 60%;
+  --ring: 38 46% 60%;
 
-  --card: 0 0% 100%;
-  /* White base cards */
-  --card-foreground: 0 100% 15%;
-  --card-border: 46 65% 52%;
+  --card: 22 42% 95%;
+  --card-foreground: 346 100% 10%;
+  --card-border: 38 46% 60%;
 
-  --popover: 0 0% 100%;
-  --popover-foreground: 0 100% 15%;
-  --popover-border: 46 65% 52%;
+  --popover: 22 42% 95%;
+  --popover-foreground: 346 100% 10%;
+  --popover-border: 38 46% 60%;
 
-  --primary: 0 100% 27%;
-  /* Cherry Red #8B0000 */
-  --primary-foreground: 0 0% 100%;
-  /* White */
+  --primary: 345 100% 21%; /* Burgundy */
+  --primary-foreground: 22 42% 92%; /* Ivory */
 
-  --secondary: 46 65% 52%;
-  /* Gold #D4AF37 */
-  --secondary-foreground: 0 0% 100%;
-  /* White */
+  --secondary: 38 46% 60%; /* Luxury Gold */
+  --secondary-foreground: 346 100% 10%;
 
-  --muted: 0 0% 98%;
-  --muted-foreground: 0 100% 30%;
-  /* Balanced dark red */
+  --muted: 33 50% 69%; /* Champagne / Soft Nude */
+  --muted-foreground: 344 100% 15%; /* Deep Wine */
 
-  --accent: 46 65% 52%;
-  /* Gold */
-  --accent-foreground: 0 100% 15%;
+  --accent: 38 46% 60%; /* Luxury Gold */
+  --accent-foreground: 345 100% 21%;
 
   --destructive: 0 84% 60%;
   --destructive-foreground: 0 0% 100%;
 
-  --chart-1: 350 70% 35%;
-  --chart-2: 45 80% 50%;
-  --chart-3: 220 50% 30%;
-  --chart-4: 280 60% 40%;
-  --chart-5: 160 50% 40%;
+  /* Custom Luxury Palette Variables */
+  --color-deep-wine: #4A0013;
+  --color-burgundy: #6A001B;
+  --color-rich-crimson: #8B1026;
+  --color-oxblood: #2A0008;
+  --color-champagne: #D6B38A;
+  --color-luxury-gold: #C7A46C;
+  --color-ivory: #F4E7DF;
 
-  --sidebar: 40 20% 98%;
-  --sidebar-foreground: 240 10% 10%;
-  --sidebar-border: 40 10% 85%;
-  --sidebar-primary: 350 70% 35%;
-  --sidebar-primary-foreground: 0 0% 100%;
-  --sidebar-accent: 40 15% 92%;
-  --sidebar-accent-foreground: 240 10% 10%;
-  --sidebar-ring: 350 70% 35%;
+  /* Footer specific colors - Replica theme */
+  --footer-bg: 345 100% 5%; /* Almost black maroon */
+  --footer-cta-bg: 345 100% 12%; /* Rich deep maroon */
+  --footer-border: 38 46% 60% / 0.1;
+  --footer-text-muted: 0 0% 100% / 0.6;
+}
 
-  --app-font-sans: 'Plus Jakarta Sans', sans-serif;
-  --app-font-serif: 'Playfair Display', serif;
-  --app-font-mono: 'Space Mono', monospace;
-  --radius: 0.25rem;
+@layer utilities {
+  .grain-texture {
+    position: relative;
+  }
+  .grain-texture::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.03;
+    pointer-events: none;
+    background-image: url("https://www.transparenttextures.com/patterns/stardust.png");
+    z-index: 1;
+  }
 
-  --shadow-2xs: 0px 2px 0px 0px rgba(0, 0, 0, 0.02);
-  --shadow-xs: 0px 2px 0px 0px rgba(0, 0, 0, 0.04);
-  --shadow-sm: 0px 2px 0px 0px rgba(0, 0, 0, 0.04), 0px 1px 2px -1px rgba(0, 0, 0, 0.02);
-  --shadow: 0px 2px 0px 0px rgba(0, 0, 0, 0.04), 0px 1px 2px -1px rgba(0, 0, 0, 0.02);
-  --shadow-md: 0px 2px 0px 0px rgba(0, 0, 0, 0.04), 0px 2px 4px -1px rgba(0, 0, 0, 0.02);
-  --shadow-lg: 0px 2px 0px 0px rgba(0, 0, 0, 0.04), 0px 4px 6px -1px rgba(0, 0, 0, 0.02);
-  --shadow-xl: 0px 2px 0px 0px rgba(0, 0, 0, 0.04), 0px 8px 10px -1px rgba(0, 0, 0, 0.02);
-  --shadow-2xl: 0px 2px 0px 0px rgba(0, 0, 0, 0.04);
+  .vignette {
+    box-shadow: inset 0 0 100px rgba(0, 0, 0, 0.4);
+  }
 
-  --tracking-normal: 0em;
-  --spacing: 0.25rem;
+  .glass-card-red {
+    background: rgba(42, 0, 8, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(199, 164, 108, 0.2);
+  }
 
-  --sidebar-primary-border: hsl(var(--sidebar-primary));
-  --sidebar-primary-border: hsl(from hsl(var(--sidebar-primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --sidebar-accent-border: hsl(var(--sidebar-accent));
-  --sidebar-accent-border: hsl(from hsl(var(--sidebar-accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --primary-border: hsl(var(--primary));
-  --primary-border: hsl(from hsl(var(--primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --secondary-border: hsl(var(--secondary));
-  --secondary-border: hsl(from hsl(var(--secondary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --muted-border: hsl(var(--muted));
-  --muted-border: hsl(from hsl(var(--muted)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --accent-border: hsl(var(--accent));
-  --accent-border: hsl(from hsl(var(--accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-  --destructive-border: hsl(var(--destructive));
-  --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+  .gold-hover {
+    transition: all 0.3s ease;
+  }
+  .gold-hover:hover {
+    color: #C7A46C !important;
+    text-shadow: 0 0 8px rgba(199, 164, 108, 0.4);
+  }
+
+  .soft-shadow-overlay {
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+  }
+
+  .footer-icon-circle {
+    @apply flex items-center justify-center rounded-full border border-white/20 w-8 h-8 transition-all duration-300 hover:border-secondary hover:bg-secondary/10;
+  }
+
+  .footer-link-active {
+    @apply text-white hover:text-secondary transition-colors duration-300 font-light;
+  }
 }
 
 .dark {

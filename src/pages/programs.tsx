@@ -7,55 +7,55 @@ import { Link } from "wouter";
 
 const programCategories = [
   {
-    category: "Executive Mastery",
+    category: "Professional Excellence",
     items: [
       {
-        id: "boardroom",
-        title: "Boardroom Mentorship",
-        description: "A 6-month intensive for directors and VP-level leaders preparing for C-suite transition. We focus on strategic elevation, executive presence, and navigating complex stakeholder environments.",
+        id: "executive-presence",
+        title: "Executive Presence",
+        description: "A workshop that helps understand, etch, demonstrate and practice one’s executive personality quotient. Focus on the effective and conscious use of body, tonality, and posture to create impact.",
         details: [
-          { label: "Duration", value: "6 Months" },
-          { label: "Format", value: "Hybrid" }
+          { label: "Focus", value: "Mindset & Body" },
+          { label: "Method", value: "Experiential" }
         ],
         image: "https://images.unsplash.com/photo-1573164713988-8665fc963095?q=80&w=2069&auto=format&fit=crop",
         link: "/contact",
-        actionText: "Apply Now"
+        actionText: "Explore"
       },
       {
-        id: "strategic",
-        title: "Strategic Influence",
-        description: "Master the chess game of corporate dynamics. Learn to shape outcomes before the meeting starts, build high-leverage alliances, and communicate with unshakeable authority.",
+        id: "presentation-engineering",
+        title: "Presentation Engineering",
+        description: "A workshop for enhanced presentation design, confidence and delivery and increased audience engagement. Convert ideas to business cases using strategic value propositioning.",
         details: [
-          { label: "Duration", value: "8 Weeks" },
-          { label: "Format", value: "Online Cohort" }
+          { label: "Skill", value: "Communication" },
+          { label: "Outcome", value: "Audience Impact" }
         ],
         image: "https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2940&auto=format&fit=crop",
         link: "/contact",
-        actionText: "Apply Now"
+        actionText: "Explore"
       }
     ]
   },
   {
-    category: "Brand & Authority",
+    category: "Service Excellence",
     items: [
       {
-        id: "personal-brand",
-        title: "Brand Architecture",
-        description: "Transform your expertise into industry authority. Craft a narrative that attracts high-level opportunities and positions you as the definitive voice in your sector.",
+        id: "customer-centric",
+        title: "The Customer Centric Leader",
+        description: "Certifying managers on critical service skills and creating a customer-centric culture within teams through coaching, training, and leading by examples.",
         details: [
-          { label: "Duration", value: "4 Weeks" },
-          { label: "Format", value: "Online Cohort" }
+          { label: "Role", value: "Leadership" },
+          { label: "Focus", value: "Culture" }
         ],
         image: "https://images.unsplash.com/photo-1588702545922-762881881b21?q=80&w=2940&auto=format&fit=crop",
         link: "/contact"
       },
       {
-        id: "linkedin",
-        title: "LinkedIn Dominance",
-        description: "Tactical execution for executives to dominate thought leadership on the world's largest professional network without spending hours a day online.",
+        id: "branded-service",
+        title: "Branded Customer Service",
+        description: "A brand lab that helps define the Service DNA, competitive advantage, and On-Brand behaviors to present a unified face to end customers.",
         details: [
-          { label: "Duration", value: "Self-Paced" },
-          { label: "Format", value: "Digital Course" }
+          { label: "Focus", value: "Brand DNA" },
+          { label: "Method", value: "Brand Lab" }
         ],
         image: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=2874&auto=format&fit=crop",
         link: "/contact"
@@ -63,26 +63,26 @@ const programCategories = [
     ]
   },
   {
-    category: "Founder & Entrepreneur",
+    category: "Team & Outbound",
     items: [
       {
-        id: "startup",
-        title: "Startup Edge",
-        description: "For female founders scaling from Seed to Series B. Manage boards, build resilient culture, and lead through hyper-growth without burning out.",
+        id: "outbound",
+        title: "Outbound Collaborative",
+        description: "An outbound workshop that challenges leadership and team skills towards themes like peak performance, initiative, and result-orientation.",
         details: [
-          { label: "Duration", value: "12 Weeks" },
-          { label: "Format", value: "Hybrid Cohort" }
+          { label: "Focus", value: "Teamwork" },
+          { label: "Type", value: "Outbound" }
         ],
         image: "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?q=80&w=2832&auto=format&fit=crop",
         link: "/contact"
       },
       {
-        id: "negotiation",
-        title: "Negotiation Masterclass",
-        description: "From term sheets to vendor contracts. Learn the aggressive, elegant negotiation strategies that win the deals others walk away from.",
+        id: "theatre",
+        title: "Theatre of the Oppressed",
+        description: "A workshop focusing on engagement and feedback using theatre, art, dance, and movement therapy to confront corporate issues.",
         details: [
-          { label: "Duration", value: "2 Days" },
-          { label: "Format", value: "In-Person Intensive" }
+          { label: "Method", value: "Art Therapy" },
+          { label: "Focus", value: "Dialoguing" }
         ],
         image: "https://images.unsplash.com/photo-1554200876-56c2f25224fa?q=80&w=2940&auto=format&fit=crop",
         link: "/contact"

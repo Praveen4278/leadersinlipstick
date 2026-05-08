@@ -41,21 +41,21 @@ export default function About() {
 
             <div>
               <ScrollReveal delay={0.2}>
-                <h2 className="font-serif text-4xl md:text-5xl font-bold mb-8">The Mission</h2>
+                <h2 className="font-serif text-4xl md:text-5xl font-bold mb-8">The Promise</h2>
                 <div className="space-y-6 text-muted-foreground text-lg leading-relaxed font-light">
                   <p>
-                    To accelerate the ascent of women into the highest echelons of leadership globally by providing elite strategy, untethered networks, and unapologetic advocacy.
+                    Our highly experiential interventions result in quantifiable changes that give the best ROI for the organization.
                   </p>
                   <div className="pt-8 grid grid-cols-1 sm:grid-cols-2 gap-10 border-t border-border/30">
                     <div>
                       <Target className="w-8 h-8 text-primary mb-6" />
-                      <h3 className="font-serif font-bold text-2xl mb-3 text-foreground">The Vision</h3>
-                      <p className="text-base">A global economy where the boardroom perfectly reflects the world it serves.</p>
+                      <h3 className="font-serif font-bold text-2xl mb-3 text-foreground">Mission</h3>
+                      <p className="text-base">To deliver end-to-end Learning & Development solutions with a direct and holistic impact on business results.</p>
                     </div>
                     <div>
                       <Globe className="w-8 h-8 text-primary mb-6" />
-                      <h3 className="font-serif font-bold text-2xl mb-3 text-foreground">The Scale</h3>
-                      <p className="text-base">Impacting 100,000 executive careers by 2030 across all major industries.</p>
+                      <h3 className="font-serif font-bold text-2xl mb-3 text-foreground">Vision</h3>
+                      <p className="text-base">To be the catalyst, leveraging individual and collective potential, opening up to limitless possibilities.</p>
                     </div>
                   </div>
                 </div>
@@ -71,16 +71,26 @@ export default function About() {
           <div className="grid md:grid-cols-2 gap-20 items-center">
             <ScrollReveal>
               <span className="text-primary uppercase tracking-widest text-sm font-bold mb-6 block">The Founder</span>
-              <h2 className="font-serif text-4xl md:text-6xl font-bold mb-6">Alexandra Sterling</h2>
+              <h2 className="font-serif text-4xl md:text-6xl font-bold mb-6">Siji Varghese</h2>
+              <div className="flex flex-wrap gap-2 mb-8">
+                {["Behavioral change & ROI consultant", "Global professional speaker", "TEDx speaker", "UN Karmaveer chakra awardee"].map((tag) => (
+                  <span key={tag} className="px-3 py-1 bg-primary/10 text-primary text-xs font-bold uppercase tracking-widest border border-primary/20">
+                    {tag}
+                  </span>
+                ))}
+              </div>
               <p className="text-xl md:text-2xl font-serif text-foreground/80 italic mb-8 leading-relaxed border-l-4 border-primary pl-6">
-                "We don't need another lean-in seminar. We need a takeover strategy."
+                "Why Fit in when you are born to Stand-out"
               </p>
-              <div className="space-y-4 text-muted-foreground font-light mb-10 text-base md:text-lg">
+              <div className="space-y-4 text-muted-foreground font-light mb-10 text-base md:text-lg leading-relaxed">
                 <p>
-                  After 15 years navigating the sharpest corners of Fortune 500 boardrooms, Alexandra realized the missing link wasn't capability—it was capital-P Power.
+                  Siji Varghese is the visionary behind Leaders in Lipstick®, a movement dedicated to celebrating and accelerating women leaders. 
                 </p>
                 <p>
-                  She founded Leaders in Lipstick to bridge the gap between being excellent at your job and commanding the room. Today, she advises global CEOs and architects leadership frameworks for top-tier enterprises.
+                  With her unique 5D Framework—Diagnose, Dream, Design, Deliver, Deploy—she delivers end-to-end solutions in the Learning & Development space that have a direct, holistic impact on business results, team performance, and individual efficacy.
+                </p>
+                <p>
+                  A recipient of the UN Karmaveer Chakra Award, Siji acts as a catalyst for leveraging individual and collective potential, opening up limitless possibilities for organizations and individuals alike.
                 </p>
               </div>
               <Button size="lg" className="rounded-none bg-primary hover:bg-secondary hover:text-foreground text-white h-14 px-10 text-base" asChild>
@@ -90,7 +100,7 @@ export default function About() {
 
             <ScrollReveal delay={0.2} className="order-first md:order-last relative group">
               <div className="absolute inset-0 bg-primary/10 translate-x-4 translate-y-4 transition-transform duration-700 ease-out group-hover:translate-x-6 group-hover:translate-y-6" />
-              <img src="/founder.png" alt="Alexandra Sterling" className="w-full h-[700px] object-cover grayscale group-hover:grayscale-0 transition-all duration-700 relative z-10" />
+              <img src="/founder.png" alt="Siji Varghese" className="w-full h-[700px] object-cover grayscale group-hover:grayscale-0 transition-all duration-700 relative z-10" />
             </ScrollReveal>
           </div>
         </div>

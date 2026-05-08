@@ -163,35 +163,11 @@ export default function Contact() {
 
             <ScrollReveal delay={0.2} className="space-y-12 md:pl-12 lg:pl-16 mt-12 md:mt-0">
               <div>
-                <h2 className="font-serif text-3xl md:text-4xl font-bold mb-8">Headquarters</h2>
-                <div className="space-y-8">
-                  <div className="flex items-start gap-5 group">
-                    <MapPin className="w-6 h-6 text-primary shrink-0 transition-transform group-hover:-translate-y-1 duration-300" />
-                    <div>
-                      <h4 className="font-bold font-serif text-xl mb-2 group-hover:text-primary transition-colors">New York</h4>
-                      <p className="text-muted-foreground font-light text-base leading-relaxed">One World Trade Center<br />Suite 4500<br />New York, NY 10007</p>
-                    </div>
-                  </div>
-                  <div className="flex items-start gap-5 group">
-                    <MapPin className="w-6 h-6 text-primary shrink-0 transition-transform group-hover:-translate-y-1 duration-300" />
-                    <div>
-                      <h4 className="font-bold font-serif text-xl mb-2 group-hover:text-primary transition-colors">London</h4>
-                      <p className="text-muted-foreground font-light text-base leading-relaxed">Level 39, One Canada Square<br />Canary Wharf<br />London E14 5AB</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div>
-                <h2 className="font-serif text-2xl md:text-3xl font-bold mb-6">Direct Lines</h2>
+                <h2 className="font-serif text-3xl md:text-4xl font-bold mb-8">Direct Contact</h2>
                 <div className="space-y-4">
                   <div className="flex items-center gap-4 group">
                     <Mail className="w-5 h-5 text-primary transition-transform group-hover:scale-110 duration-300" />
-                    <a href="mailto:executive@leadersinlipstick.com" className="text-base text-foreground hover:text-primary transition-colors">executive@leadersinlipstick.com</a>
-                  </div>
-                  <div className="flex items-center gap-4 group">
-                    <Phone className="w-5 h-5 text-primary transition-transform group-hover:scale-110 duration-300" />
-                    <a href="tel:+12125550199" className="text-base text-foreground hover:text-primary transition-colors">+1 (212) 555-0199</a>
+                    <a href="mailto:contact@sijivarghese.com" className="text-base text-foreground hover:text-primary transition-colors">contact@sijivarghese.com</a>
                   </div>
                 </div>
               </div>

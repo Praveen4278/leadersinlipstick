@@ -68,15 +68,16 @@ export default function Home() {
             </motion.div>
             
             <h1 className="font-serif text-5xl md:text-7xl font-bold tracking-tight text-foreground leading-[1.05] mb-8">
-              <RevealText text="Own Your " delay={0.2} className="inline-block" />
-              <RevealText text="Power." delay={0.4} className="inline-block text-primary italic" />
+              <RevealText text="Why Fit In " delay={0.2} className="inline-block" />
+              <RevealText text="When You Are" delay={0.4} className="inline-block" />
               <br />
-              <RevealText text="Rule Your Space." delay={0.6} />
+              <RevealText text="Born to " delay={0.6} className="inline-block" />
+              <RevealText text="Stand-out." delay={0.8} className="inline-block text-primary italic" />
             </h1>
             
-            <ScrollReveal delay={0.8}>
+            <ScrollReveal delay={1.0}>
               <p className="text-lg md:text-xl text-foreground/80 leading-relaxed mb-12 max-w-2xl font-light">
-                A bold, unapologetic community for high-achieving women leaders, executives, and entrepreneurs who are done shrinking themselves.
+                Leaders in Lipstick® celebrates women leaders. We deliver end-to-end Learning & Development solutions with a direct impact on business results and individual efficacy.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-6">
@@ -97,16 +98,16 @@ export default function Home() {
         <div className="container mx-auto px-4 md:px-6">
           <div className="grid md:grid-cols-2 gap-16 items-center">
             <div>
-              <RevealText text="The Boardroom is" className="font-serif text-4xl md:text-5xl font-bold" />
-              <RevealText text="Ours." className="font-serif text-4xl md:text-5xl font-bold text-primary italic mb-10" delay={0.2} />
+              <RevealText text="The ROI of" className="font-serif text-4xl md:text-5xl font-bold" />
+              <RevealText text="Learning." className="font-serif text-4xl md:text-5xl font-bold text-primary italic mb-10" delay={0.2} />
               
               <ScrollReveal delay={0.4}>
                 <div className="space-y-6 text-muted-foreground text-lg leading-relaxed font-light">
                   <p>
-                    We don't wait for a seat at the table. We build our own table, and we design the room around it.
+                    Our highly experiential interventions result in quantifiable changes that give the best ROI for the organization.
                   </p>
                   <p>
-                    Leaders in Lipstick is not a generic networking group. It is an elite accelerator for women who have already broken glass ceilings and are now architecting skyscrapers.
+                    Using our 5D Framework—Diagnose, Dream, Design, Deliver, Deploy—we act as the catalyst for leveraging individual and collective potential, opening up to limitless possibilities.
                   </p>
                 </div>
                 <div className="mt-12 group">
@@ -151,21 +152,21 @@ export default function Home() {
             {[
               {
                 icon: <Star className="w-8 h-8 text-primary mb-8 transition-transform duration-500 group-hover:scale-110" />,
-                title: "Executive Programs",
-                desc: "Intensive masterclasses on negotiation, boardroom influence, and strategic thinking.",
+                title: "Professional Excellence",
+                desc: "Workshops designed to focus on skills, techniques and mindset of peak performance and personal effectiveness.",
                 link: "/programs"
               },
               {
                 icon: <Briefcase className="w-8 h-8 text-primary mb-8 transition-transform duration-500 group-hover:scale-110" />,
-                title: "Corporate Solutions",
-                desc: "Transform your organization's leadership pipeline with our bespoke diversity and capability training.",
-                link: "/corporate-solutions"
+                title: "Service Excellence",
+                desc: "Define your Service DNA and On-Brand behaviors to present a unified face to your customers.",
+                link: "/programs"
               },
               {
                 icon: <Users className="w-8 h-8 text-primary mb-8 transition-transform duration-500 group-hover:scale-110" />,
-                title: "Global Community",
-                desc: "An exclusive network of 5,000+ top-tier women leaders across 40 countries.",
-                link: "/community"
+                title: "Team Interventions",
+                desc: "Challenge leadership and team-oriented skills through outbound workshops and collaborative experiences.",
+                link: "/programs"
               }
             ].map((item, i) => (
               <ScrollReveal key={i} delay={i * 0.15}>

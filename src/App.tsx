@@ -13,6 +13,7 @@ import Events from "@/pages/events";
 import SuccessStories from "@/pages/success-stories";
 import Resources from "@/pages/resources";
 import Contact from "@/pages/contact";
+import DesignSystem from "@/pages/design-system";
 
 const queryClient = new QueryClient();
 
@@ -28,6 +29,7 @@ function Router() {
       <Route path="/success-stories" component={SuccessStories} />
       <Route path="/resources" component={Resources} />
       <Route path="/contact" component={Contact} />
+      <Route path="/design-system" component={DesignSystem} />
       <Route component={NotFound} />
     </Switch>
   );

@@ -45,10 +45,8 @@ export function Navbar() {
       )}
     >
       <div className="container mx-auto px-4 md:px-6 h-20 flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-2 z-50">
-          <span className="font-serif font-bold text-2xl tracking-tighter text-primary">
-            Leaders in Lipstick
-          </span>
+        <Link href="/" className="flex items-center z-50">
+          <img src="/logo-bgremove.png" alt="Leaders in Lipstick" className="h-16 w-auto object-contain" />
         </Link>
 
         {/* Desktop Nav */}
